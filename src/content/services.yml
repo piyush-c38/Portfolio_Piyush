@@ -4,17 +4,17 @@ cta_title: Ready to Start Your Project?
 cta_description: Let's discuss your requirements and create something amazing together.
 process:
   - step: "01"
-    title: Understand Requirements
-    description: I start by understanding your goals, requirements, and target audience to create a comprehensive project plan.
+    title: Understand
+    description: I start by understanding your business & target audience
   - step: "02"
-    title: Plan the Architecture
-    description: Creating wireframes and prototypes to visualize the solution before development begins.
+    title: Plan
+    description: Ensure the right architechture & design  - the UI/UX :)
   - step: "03"
-    title: Build & Iterate
-    description: Building your solution with modern technologies while ensuring quality through rigorous testing.
+    title: Build
+    description: Build your solution with appropriate technologies while ensuring quality & optimisation
   - step: "04"
-    title: Deploy & Support
-    description: Deploying your project and providing ongoing support to ensure continued success.
+    title: Deploy
+    description: Finally, deploy scalable & maintainable solution
 services:
   - slug: ai-automation
     title: AI Automation & Agentic AI
@@ -60,7 +60,7 @@ services:
         link: https://git-insight-one.vercel.app/
   - slug: full-stack
     title: Full-Stack Web Applications
-    description: Production-ready web applications built with modern technologies, optimized for performance, scalability, and maintainability.
+    description: Production-ready web applications built & optimized for performance, scalability, and maintainability.
     section_label: Concept Websites
     card_features:
       - SaaS Products
