@@ -5,6 +5,7 @@ import Footer from "../components/Footer";
 import { ArrowLeft, ExternalLink, Calendar } from "lucide-react";
 import { getServiceBySlug } from "@/lib/content";
 import { openEmailClient } from "@/lib/site";
+import { ProgressiveImage } from "@/components/ProgressiveImage";
 
 const ServiceDetail = () => {
   const { service } = useParams();
@@ -69,7 +70,7 @@ const ServiceDetail = () => {
                 <div key={project.title} className="group">
                   <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 border border-gray-100">
                     <div className="h-48 overflow-hidden">
-                      <img
+                      <ProgressiveImage
                         src={project.image}
                         alt={project.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

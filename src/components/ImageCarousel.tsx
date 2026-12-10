@@ -1,5 +1,5 @@
-
 import React from "react";
+import { ProgressiveImage } from "./ProgressiveImage";
 
 const placeholders = [
   "data/WrkExp1.png",
@@ -18,7 +18,7 @@ const ImageCarousel = () => {
           scroll-snap-x
           px-2
           "
-        style={{ scrollSnapType: "x mandatory", scrollbarColor:"revert" }}
+        style={{ scrollSnapType: "x mandatory", scrollbarColor: "revert" }}
       >
         {placeholders.map((img, i) => (
           <div
@@ -34,11 +34,10 @@ const ImageCarousel = () => {
             "
             style={{ scrollSnapAlign: "center" }}
           >
-            <img
+            <ProgressiveImage
               src={img}
               alt={`carousel-${i + 1}`}
               className="w-full h-full object-cover rounded-2xl"
-              loading="lazy"
             />
           </div>
         ))}
@@ -46,10 +45,7 @@ const ImageCarousel = () => {
       {/* Pagination Dots */}
       <div className="mt-3 flex gap-1 justify-center">
         {placeholders.map((_, i) => (
-          <div
-            key={i}
-            className="w-2.5 h-2.5 rounded-full bg-gray-300"
-          ></div>
+          <div key={i} className="w-2.5 h-2.5 rounded-full bg-gray-300"></div>
         ))}
       </div>
     </div>

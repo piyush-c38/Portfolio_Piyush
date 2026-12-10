@@ -1,5 +1,6 @@
 import { Calendar, ExternalLink } from "lucide-react";
 import { PortfolioProject } from "@/lib/content";
+import { ProgressiveImage } from "./ProgressiveImage";
 
 type ProjectCardProps = {
   project: PortfolioProject;
@@ -8,7 +9,7 @@ type ProjectCardProps = {
 const ProjectCard = ({ project }: ProjectCardProps) => (
   <article className="group h-full overflow-hidden rounded-xl border border-gray-100 bg-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#aee0ff]">
     <div className="h-48 overflow-hidden">
-      <img
+      <ProgressiveImage
         src={project.image}
         alt={project.title}
         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"

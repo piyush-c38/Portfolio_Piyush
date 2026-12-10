@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 import { blogPosts } from "@/lib/content";
 import { Reveal, RevealGroup } from "@/components/animation/Reveal";
 import SplitText from '@/components/animation/SplitText';
+import { ProgressiveImage } from '@/components/ProgressiveImage';
 
 const Blog = () => {
   const categories = ["All", ...new Set(blogPosts.map((post) => post.category))];
@@ -58,7 +59,7 @@ const Blog = () => {
                 <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
                   <div className="md:flex">
                     <div className="md:w-1/2">
-                      <img
+                      <ProgressiveImage
                         src={featuredPost.image}
                         alt={featuredPost.title}
                         className="w-full h-64 md:h-full object-cover"
@@ -129,7 +130,7 @@ const Blog = () => {
                     <article className="group cursor-pointer">
                       <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
                         <div className="h-48 overflow-hidden">
-                          <img
+                          <ProgressiveImage
                             src={post.image}
                             alt={post.title}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

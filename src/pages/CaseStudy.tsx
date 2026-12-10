@@ -10,6 +10,7 @@ import {
     getServiceCaseStudyBySlug,
     getServiceProjectBySlug,
 } from "@/lib/content";
+import { ProgressiveImage } from "@/components/ProgressiveImage";
 
 const pageVariants = {
     initial: {
@@ -82,7 +83,7 @@ const CaseStudy = () => {
                 exit="exit"
             >
                 <section className="relative h-[80svh] overflow-hidden">
-                    <img
+                    <ProgressiveImage
                         src={heroImage}
                         alt={`${title} hero`}
                         width={1600}
@@ -149,10 +150,9 @@ const CaseStudy = () => {
                                 className="container-full mt-12 md:mt-16"
                             >
                                 <div className="relative aspect-[16/9] overflow-hidden group">
-                                    <img
+                                    <ProgressiveImage
                                         src={chapter.image}
                                         alt={`${title} - ${chapter.heading}`}
-                                        loading="lazy"
                                         width={1600}
                                         height={900}
                                         className="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105"

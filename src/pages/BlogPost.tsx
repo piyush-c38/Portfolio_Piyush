@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { Clock, Calendar } from 'lucide-react';
 import { getBlogBySlug } from "@/lib/content";
 import MarkdownContent from "@/components/MarkdownContent";
+import { ProgressiveImage } from '@/components/ProgressiveImage';
 
 const BlogPost = () => {
   const params = useParams();
@@ -44,11 +45,10 @@ const BlogPost = () => {
           <Link to="/blog" className="text-sm text-black/55 hover:text-black mb-5 inline-block">
             ← Back to Blog
           </Link>
-          <img
+          <ProgressiveImage
             src={blog.image}
             alt={blog.title}
             className="w-full h-[195px] sm:h-[260px] object-cover rounded-xl shadow mb-6"
-            loading="lazy"
           />
           <h1 className="text-2xl sm:text-4xl font-light mb-2">{blog.title}</h1>
           <div className="flex items-center justify-start gap-4 mt-4 mb-10">
