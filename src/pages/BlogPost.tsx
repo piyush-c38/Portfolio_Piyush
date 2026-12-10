@@ -65,7 +65,7 @@ const BlogPost = () => {
             </div>
           </div>
           <MarkdownContent
-            className="prose prose-neutral max-w-none text-black/80 text-base leading-relaxed mb-2"
+            className="prose prose-neutral max-w-none text-black/80 text-lg leading-relaxed mb-2 sm:*:prose-lg sm:prose-xl"
             content={blog.content}
             preserveLineBreaks
           />
