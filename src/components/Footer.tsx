@@ -7,7 +7,7 @@ import { siteContent } from "@/lib/content";
 const NAVS = [
   { label: "Home", to: "/" },
   { label: "Portfolio", to: "/portfolio" },
-  { label: "Services", to: "/services" },
+  // { label: "Services", to: "/services" },
   { label: "Blog", to: "/blog" },
 ];
 

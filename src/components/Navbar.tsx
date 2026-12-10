@@ -8,7 +8,7 @@ import ShinyText from "./animation/ShinyText.js";
 const NAV_ITEMS = [
   { name: "Home", href: "/" },
   { name: "Portfolio", href: "/portfolio" },
-  { name: "Services", href: "/services" },
+  // { name: "Services", href: "/services" },
   { name: "Blog", href: "/blog" },
 ];
 
