@@ -287,7 +287,7 @@ The architecture is intentionally modular, making it easy to extend with additio
 
 ## What I Learned
 
-Building Rescue the Animal taught us something interesting.
+Building Rescue the Animal taught me something interesting.
 The difficult part wasn't integrating AI.
 The difficult part was understanding what people actually need during emergencies.
 
