@@ -7,7 +7,7 @@ date: 2026-07-11
 readTime: 18 min read
 category: Software Development
 image: https://res.cloudinary.com/yfhun3wh/image/upload/v1783780341/rta-2_mywtmu.jpg
-featured: true
+featured: false
 ---
 Most people are unable to think clearly during an emergency.
 

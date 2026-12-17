@@ -48,9 +48,9 @@ const BlogPost = () => {
           <ProgressiveImage
             src={blog.image}
             alt={blog.title}
-            className="w-full h-[195px] sm:h-[260px] object-cover rounded-xl shadow mb-6"
+            className="w-full h-[195px] sm:h-[260px] object-cover rounded-xl shadow "
           />
-          <h1 className="text-2xl sm:text-4xl font-light mb-2">{blog.title}</h1>
+          <h1 className="text-2xl sm:text-4xl font-light mb-2 mt-6">{blog.title}</h1>
           <div className="flex items-center justify-start gap-4 mt-4 mb-10">
             <span className="text-sm font-medium text-center text-black bg-gray-200 px-3 py-1 rounded-md">
               {blog.category}
